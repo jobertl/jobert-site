@@ -2,6 +2,12 @@
 
 **The Invisible Hook** by Peter T. Leeson might be one of the strangest books I've recently read, mainly because it focuses on the unlikely relationship between two highly disparate subjects: pirates and economic principles. Despite how outlandish this premise may be,
 
+## Book Club
+
+**Alexander: God, King Man** by Edmund Richardson is the latest in a millennia-long line of biographies about Alexander the Great. While much has already been said about Alexander's life, conquests, and exploits throughout the ages, Richardson manages to re-tell this well-trod story through fresh new lenses, and does so with historically-accurate aplomb.
+
+(new archaeological findings, links to cultures Alexander conquered, Alexander's impact)
+
 ## Cinematheque
 
 I’ll get this out of the way first: **The Odyssey** isn’t my favourite Christopher Nolan film (that honour goes to Interstellar). However, with how it interprets its source material of Homer’s millennia-old epic, along with the discussion said interpretation has generated, I’m more than willing to make the claim that The Odyssey is Nolan’s most culturally-relevant film since the Dark Knight trilogy.
