@@ -11,7 +11,7 @@ tags: update
 - Peter Moore led a trombone masterclass at the RNCM
 - I'm now the captain of the RNCM's University Challege team
 
-![Collage for 2026-11-27](/assets/images/2026-11-27.JPG)
+![Collage for 2026-12-04](/assets/images/2026-12-04.JPG)
 
 ## Life Update
 
@@ -25,7 +25,15 @@ The wind ensemble's second rehearsal was technically five hours long, but split 
 
 While I mentioned that I had a rather intense day last week, there was one this week that blew it out of the water, as I was at the RNCM for a whopping 11 hours straight. In the morning, the trombone studio had a masterclass with Peter Moore, which I unfortunately didn't get to play in, though I did ask him a question about programming recitals at the very end. Strangely, it felt like I had heard most of his advice to my colleagues from a whole host of different sources before, proving what one of my former teachers said about masterclasses just being the same advice in different packages surprisingly accurate. After lunch, I had a private lesson where I continued working on a piece I'll be playing next week, before heading to another five-hour long wind ensemble rehearsal. In its second half, this rehearsal was interrupted by a fire alarm, but the ensemble still managed to make significant progress with our remaining time, and I was more than happy to head home once all was said and done.
 
-After a final 'dress rehearsal' (I'm putting that in quotation marks since it wasn't listed at one according to my schedule), it was time for the concert itself. Since the programme was a whopping 90 minutes long, I'll list it below as a pseudo-appendix, but I thought it went quite well overall. However, I did make some slight mistakes, likely due to my unfamiliarity with and exhaustion caused by the more intensive European concert rehearsal style, though this shouldn't be an issue in the future now that I've experienced it once.
+After a final 'dress rehearsal' (I'm putting that in quotation marks since it wasn't listed at one according to my schedule), it was time for the concert itself. Since the programme lasted for 90 minutes, far longer than I ever played a UBC wind ensemble concert, I'll list it below as a pseudo-appendix for reference (you can probably find it on the RNCM website as well, assuming it hasn't undergone a revamp by the time you're reading this). The concert went quite well overall, and it goes without saying that Peter Moore's playing in Schuller's Eine Kleine Posaunenmusik was the night's ighlight, even despite me facing the opposite direction from his bell. However, I did make some slight mistakes throughout, likely due to my unfamiliarity with and exhaustion caused by the more intensive European concert rehearsal style, though this shouldn't be an issue in the future now that I've experienced it.
+
+- Cindy McTee - Finish Line
+- Sonia Gorji - Vortex
+- Kevin Day - Symphony No.2
+- Gunther Schuller - Eine Kleine Posaunenmusik
+- Amy Tyson - A Supermarket in Manchester
+- Ida Gotkovsky - Poème du Feu
+- José Suñer - El Jardín de Hera
 
 ### Music-Related Things
 
