@@ -9,7 +9,7 @@ tags: update
 **TL;DR:**
 - I had two concerts in the last seven days
 - Peter Moore led a trombone masterclass at the RNCM
-- I'm now the captain of the RNCM's University Challege team
+- I'm now the captain of the RNCM's University Challenge team
 
 ![Collage for 2026-12-04](/assets/images/2026-12-04.JPG)
 
