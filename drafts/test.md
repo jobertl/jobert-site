@@ -4,9 +4,11 @@
 
 ## Book Club
 
-**Alexander: God, King Man** by Edmund Richardson is the latest in a millennia-long line of biographies about Alexander the Great. While much has already been said about Alexander's life, conquests, and exploits throughout the ages, Richardson manages to re-tell this well-trod story through fresh new lenses, and does so with historically-accurate aplomb.
+**Alexander: God, King, Man** by Edmund Richardson is the latest in a millennia-long line of biographies about Alexander the Great. While much has already been said about Alexander's life, conquests, and exploits by historians throughout the ages, Richardson manages to re-tell this well-trod story through fresh new lenses, and does so with historically-accurate aplomb. In fact, I'd go as far to say that it is a biography that everyone must read, regardless of their interest towards the genre or subject matter. That's how good I think it is.
 
-(new archaeological findings, links to cultures Alexander conquered, Alexander's impact)
+If that isn't convincing enough, I'll share how I discovered this book. In the middle of reading The Economist (or more accurately, once of its free services I subscribe to), I came across a review of it that described the biography as 'rollicking'. According to Merriam-Webster, that is an adjective meaning 'boisterously carefree, joyful, or high-spirited' - certainly not the type of terminology that would normally be used by a deadpan-at-most publication like The Economist. With this book being lauded by such colourful wording by an esteemed publication, I immediately put Alexander: God, King, Man down on my reading list, although it took me quite a while to get to it after getting through other books first. However, my patience was rewarded upon reading
+
+(new archaeological findings, links to cultures Alexander conquered, Alexander's impact on the world)
 
 ## Cinematheque
 
