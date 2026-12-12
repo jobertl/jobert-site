@@ -11,7 +11,7 @@ tags: update
 - A Christmas pub quiz did me in
 - The RNCM Library hosted a Christmas party
 
-![Collage for 2026-12-04](/assets/images/2026-12-04.JPG)
+![Collage for 2026-12-11](/assets/images/2026-12-11.JPG)
 
 ## Life Update
 
