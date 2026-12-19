@@ -1,13 +1,15 @@
 ---
-title: "TITLE"
+title: "Carmen, Pop Rehearsal, and Reviewing"
 date: 2026-12-18
 tags: update review_baked
 ---
 
-# TITLE
+# Carmen, Pop Rehearsal, and Reviewing
 
 **TL;DR:**
-- (FINISH BPCR REVIEW!)
+- I played a brass dectet version of Bizet's Carmen
+- I did a rehearsal for a pop performance
+- Baked pork chop rice reviews are back!
 
 ![Collage for 2026-12-11](/assets/images/2026-12-11.JPG)
 
@@ -39,16 +41,18 @@ My visit to Manchester's Museum of Science and Industry turned out to be a bit u
 
 ## Baked Pork Chop Rice Review
 
-Despite being in Manchester for almost three months to the day now, I can't believe that I had to wait until December to indulge in backed pork chop rice again. HK BBQ and Baked
+Despite being in Manchester for almost three months to the day now, I can't believe I had to wait until December to indulge in backed pork chop rice again, with my last time having the dish being onboard one of my flights here in September. To end this drought, I turned to HK BBQ and Baked, a takeaway place near where I live specialising in exactly what its name suggests. Seeing as this is my first time eating baked pork chop rice in the UK, this review will serve as my baseline for future ones here, so consider this a standard-setter.
 
-Sauce: 2/5 - Rather bland and low in quantity, with a lack of tomato flavour or a nice red colour.
+Sauce: 2/5 - Rather bland and low in quantity, with a lack of tomato flavour or an appetising red colour.
 
-Rice: 4/5 - Properly fried and crispy, while not being too dry. The highlight of this dish.
+Rice: 4/5 - Properly fried and crispy, while not being too dry. The unsung highlight of this dish.
 
 Pork chop: 3/5 - Pan-fried with better quality of pork compared to Hong Kong. Nothing too fancy or disappointing about it.
 
-Additional toppings: 2/5 - Only a couple tomatoes and a few sad-looking slices of onion.
+Additional toppings: 2/5 - Only a couple tomatoes and a few sad-looking slices of onion. At least there's something other than pork.
 
-Portion size: 4/5 - Didn't look that big at first glance, but was certainly deeper than I expected.
+Portion size: 4/5 - Didn't look that big at first glance, but the dish was certainly deeper than I expected.
 
-Total score and final remarks: 15/25 - For my first baked pork chop rice in Manchester
+Total score and final remarks: 15/25 - For my first baked pork chop rice in Manchester, HK BBQ and Baked's take on it was decent, almost like a 'premium' version of what I'd expect from a Hong Kong-based restaurant. As such, my comparisons and subsequent rankings are from a Hong Kong perspective, rather than a Vancouver perspective, Aside from the price point I got it at, I've got a theory as to why this may be the case, and it all centres on how the pork chop was prepared.
+
+In Vancouver, the pork chops are deep-fried cutlets, while HK BBQ and Baked uses pan-fried pork chops like present-day Hong Kong restaurants. Present-day is the keyword here, as Hong Kong restaurants originally deep-fried cutlets as well, before switching to pan-fried pork chops over 20 years ago to cut costs. With the Hong Kong diaspora in Vancouver mainly coming over in the 1980s, as opposed to the Manchester diaspora arriving in the 2020s, it makes sense as to why a Manchester-based chef would make a version of baked pork chop rice more similar to its present-day Hong Kong counterpart. Still, I've only got a sample size of one here, so I'm more than happy to be proven wrong on this front.
