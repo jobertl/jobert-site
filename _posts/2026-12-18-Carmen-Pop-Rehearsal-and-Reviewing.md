@@ -11,7 +11,7 @@ tags: update review_baked
 - I did a rehearsal for a pop performance
 - Baked pork chop rice reviews are back!
 
-![Collage for 2026-12-11](/assets/images/2026-12-11.JPG)
+![Collage for 2026-12-18](/assets/images/2026-12-18.JPG)
 
 ## Life Update
 
