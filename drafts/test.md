@@ -8,9 +8,11 @@
 
 If that opening spiel wasn't convincing enough, I'll share how I first discovered this book. In the middle of reading The Economist (or more accurately, once of its free services I subscribe to), I came across a review of it that described the biography as 'rollicking'. According to Merriam-Webster, that is an adjective meaning 'boisterously carefree, joyful, or high-spirited' - certainly not the type of terminology that would normally be used by a deadpan-at-most publication like The Economist. With this book being lauded by such colourful wording by an esteemed publication, I immediately put **Alexander: God, King, Man** down on my reading list, although it took me quite a while to get to it since I had other books to read first. However, my patience was rewarded upon leafing through its first few pages, which marked the beginning of a conqueror's transcontinental odyssey.
 
-As expected of a biography, **Alexander: God, King, Man** covers Alexander the Great's life from his birth to death, although it supplements the established narrative with material from new primary sources unavailable to his previous chroniclers. These include Macedonian tombs, papyrus fragments, and bureaucratic tablets from the Persian archives
+As expected of a biography, **Alexander: God, King, Man** covers Alexander the Great's life from his birth to death, although it supplements the established narrative with material from new primary sources unavailable to his previous chroniclers. These include Macedonian tombs, papyrus fragments, and bureaucratic tablets from the Persian archives, and these archaeological findings are used to paint a more vivid picture of Alexander's reign and exploits for the modern reader. Richardson also inserts literature quotations and artworks from the cultures Alexander conquered from time to time, and while these often have little to do with Alexander himself, they give valuable insight into the diverse lands and cultures he ruled over. Considering he lorded over an empire stretching from Egypt to India, this aspect of Alexander's conquests is something this biography spares no expense in covering.
 
-(new archaeological findings that flesh out the narrative, links to cultures Alexander conquered, Alexander's impact on the world)
+One of the most interesting
+
+(Alexander incorporated regnal traditions from conquered lands and their peoples into his cour, links to cultures Alexander conquered, Alexander's impact on the world)
 
 ## Cinematheque
 
