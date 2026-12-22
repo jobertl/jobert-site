@@ -17,6 +17,10 @@ title: Archive
 ## External Reviews
 <a href="https://www.classicalsource.com/cd/a-hip-old-world-eroica-from-minasi-ensemble-resonanz/">Classical Source: A HIP, Old-World Eroica from Minasi & Ensemble Resonanz</a>
 
+<a href="https://www.classicalsource.com/cd/angels-and-devils-angela-hewitt-plays-scarlatti-vol-3-on-hi-res-download-and-lp/">Classical Source: Angels and Devils: Angela Hewitt Plays Scarlatti Vol. 3 on Hi-res Download and LP</a>
+
+<a href="https://www.classicalsource.com/concert/royal-northern-college-of-music-tchaikovskys-eugene-onegin/">Classical Source: Royal Northern College of Music – Tchaikovsky’s Eugene Onegin</a>
+
 # Miscellaneous
 [Vote Jobert - Jobert for MUSA President](/archive/vote.html)
 
