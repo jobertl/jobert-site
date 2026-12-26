@@ -11,7 +11,7 @@ tags: update review_music
 - I visit the Imperial War Museum North
 - Have two more of my reviews as a Christmas present!
 
-![Collage for 2026-12-11](/assets/images/2026-12-11.JPG)
+![Collage for 2026-12-25](/assets/images/2026-12-25.JPG)
 
 ## Life Update
 
