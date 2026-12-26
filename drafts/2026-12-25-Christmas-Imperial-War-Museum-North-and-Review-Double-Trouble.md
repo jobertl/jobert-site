@@ -1,19 +1,23 @@
 ---
-title: "TITLE"
+title: "Christmas, Imperial War Museum North, and Review Double Trouble"
 date: 2026-12-25
 tags: update review_music
 ---
 
-# TITLE
+# Christmas, Imperial War Museum North, and Review Double Trouble
 
 **TL;DR:**
-- 
+- Merry Christmas!
+- I visit the Imperial War Museum North
+- Have two more of my reviews as a Christmas present!
 
 ![Collage for 2026-12-11](/assets/images/2026-12-11.JPG)
 
 ## Life Update
 
 ### Non-Music Things
+
+For those of you who celebrate, Merry Christmas! For those of you who don't, I hope you're having a restful winter break just like me, which is why this update will be shorter than usual. Rest assured that my usual content will be back once school resumes in a couple of weeks, so stay tuned!
 
 After going to its London counterpart over two years ago, I finally visited the Imperial War Museum North, and it certainly lived up to expectations. While it obviously doesn't have the storied history of the main branch, IWM North still captures the same feeling of how all-encompassing and thus utterly horrifying war can be, which was what captivated me during my London branch visit and made it one of my favourite museums of all time. 
 
